@@ -1,0 +1,4 @@
+(some shit might have a code-word because modders can remove scripts that look sus)
+
+DiscordWebhook.cs = anticheat
+RoomCodeChecker.cs = Kick hammer script
